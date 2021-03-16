@@ -1,3 +1,0 @@
-= Home =
-= Security And Identity =
-== Authentication ==
