@@ -4,4 +4,4 @@ Welcome to the JCSP wiki!
 
 :: [[Authentication]]
 
-:: [[Override Identity tables]]
+:: [[Override Identity Tables]]
