@@ -1,5 +1,9 @@
 Refer to [Facebook, Google, and external provider authentication in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/social/?view=aspnetcore-5.0&tabs=visual-studio)
 
+__FORCETOC__
+
+# FaceBook
+
 ## Create the app in Facebook
 
 * Add the Microsoft.AspNetCore.Authentication.Facebook NuGet package to the project.
