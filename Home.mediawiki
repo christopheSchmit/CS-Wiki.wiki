@@ -2,6 +2,6 @@ Welcome to the JCSP wiki!
 
 == '''Security And Identity''' ==
 
-=== [[Authentication]] ===
+:: [[Authentication]]
 
-=== Override Identity tables ===
+:: [[Override Identity tables]]
