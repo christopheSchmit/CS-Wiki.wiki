@@ -25,3 +25,12 @@ app.module.ts ->
 import {TranslateLoader, TranslateModule} from '@ngx-translate/core';
 import {TranslateHttpLoader} from '@ngx-translate/http-loader';
 import {HttpClient, HttpClientModule} from '@angular/common/http';
+
+
+## Miscellaneous
+
+Filter result from observable
+
+`this._assetService.listAssets().pipe(
+    map((assets: Asset[]) => (assets || []).filter(asset => asset.type === [TON_TYPE]))
+).subscribe(assets => {})`
