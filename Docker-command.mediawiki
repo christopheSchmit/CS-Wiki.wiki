@@ -10,6 +10,7 @@ Copy file 				docker cp backend:/usr/local/tomcat/logs/m2-services.log c:\cs\sou
 
 
 DockerFile sample :
+<pre>
 # This tomcat image allows the usage of installed fonts and is required
 # to get the XLS to PDF conversion working
 FROM tomcat:9-jdk8
@@ -28,3 +29,4 @@ COPY ./target/*.war $CATALINA_HOME/webapps/ROOT.war
 # Copy fonts for PDF conversion
 RUN mkdir -p /usr/share/fonts
 COPY ./src/main/resources/fonts/ /usr/share/fonts
+</pre>
