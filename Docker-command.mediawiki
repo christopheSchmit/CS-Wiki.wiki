@@ -11,22 +11,14 @@ Copy file 				docker cp backend:/usr/local/tomcat/logs/m2-services.log c:\cs\sou
 
 DockerFile sample :
 <pre>
-# This tomcat image allows the usage of installed fonts and is required
-# to get the XLS to PDF conversion working
+# Use docker with tomcat and jdk-8
 FROM tomcat:9-jdk8
 
-# Increase java memory usage limit
-ENV JAVA_OPTS "-XX:+UseContainerSupport -XX:MaxRAMPercentage=75.0 -XX:+HeapDumpOnOutOfMemoryError"
+# Copy configuration file
+ENV HOME /usr/local/tomcat
+COPY ./src/application.json $HOME/conf/server.xml
 
-# Copy our server configuration
-ENV CATALINA_HOME /usr/local/tomcat
-COPY ./src/main/resources/tomcat-server.xml $CATALINA_HOME/conf/server.xml
-
-# Copy application WAR in ROOT of tomcat server
-RUN rm -rf $CATALINA_HOME/webapps/ROOT
-COPY ./target/*.war $CATALINA_HOME/webapps/ROOT.war
-
-# Copy fonts for PDF conversion
-RUN mkdir -p /usr/share/fonts
-COPY ./src/main/resources/fonts/ /usr/share/fonts
+# Copy site in ROOT of tomcat server
+RUN rm -rf $HOME/webapps/ROOT
+COPY ./src/output/*.* $HOME/webapps
 </pre>
