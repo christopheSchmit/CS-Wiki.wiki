@@ -1,4 +1,4 @@
-Welcome to the JCSP wiki!
+Welcome to the CS wiki!
 
 == '''Security And Identity''' ==
 
