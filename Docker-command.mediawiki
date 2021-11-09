@@ -6,6 +6,7 @@ Stop docker				docker stop backend
 Remove docker				docker rm backend
 
 Connect to browse directory		docker exec -t -i backend /bin/bash
+                                        docker exec -t -i backend powershell
 Copy file 				docker cp backend:/usr/local/tomcat/logs/m2-services.log c:\cs\sources
 
 
